@@ -1,0 +1,2 @@
+ALTER TABLE shop_websites
+ADD COLUMN IF NOT EXISTS sections_json TEXT NOT NULL DEFAULT '[]';
