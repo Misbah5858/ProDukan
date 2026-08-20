@@ -1,0 +1,14 @@
+[Unit]
+Description=ProDukan PostgreSQL backup
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+User=tabish
+WorkingDirectory=/home/tabish/apps/produkan/backend
+EnvironmentFile=-/home/tabish/apps/produkan/backend/.backup.env
+ExecStart=/home/tabish/apps/produkan/backend/scripts/backup_postgres.sh
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
