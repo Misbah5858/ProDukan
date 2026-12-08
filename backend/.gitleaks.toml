@@ -1,0 +1,5 @@
+# Test fixtures use throwaway passwords (for example `password="NotifyPass123"`).
+# They are not real credentials; production secrets live in the server .env only.
+[allowlist]
+description = "Test fixture credentials"
+paths = ['''tests/''']
